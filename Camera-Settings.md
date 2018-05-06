@@ -1,3 +1,7 @@
+Untuk memulai apperture klik:
+
+C untuk memulai
+
 untuk melakukan follow:
 * klik + 
 * klik "follow"
